@@ -744,6 +744,7 @@ fs.writeFileSync(
   `User-agent: *\nAllow: /\n\nSitemap: ${site.siteUrl}/sitemap.xml\n`,
   'utf8'
 );
+fs.writeFileSync(path.join(DIST, 'CNAME'), `${site.domain}\n`, 'utf8');
 
 const sitemapEntries = [
   { path: '/', lastmod: site.updatedAt, changefreq: 'daily', priority: '1.0' },
