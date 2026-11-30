@@ -1,0 +1,47 @@
+[
+  {
+    "platform": "Windows",
+    "client": "Clash Verge Rev",
+    "recommended": true,
+    "protocols": "SS / VMess / VLESS / Trojan / Hysteria2",
+    "description": "基于 Mihomo (Clash.Meta) 内核的现代化桌面客户端，支持 TUN 全局模式与自定义分流。",
+    "downloadUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+    "guideHref": "/blog/windows-clash-verge-rev-guide/"
+  },
+  {
+    "platform": "macOS",
+    "client": "Mihomo Party / Clash Verge Rev",
+    "recommended": true,
+    "protocols": "SS / VMess / VLESS / Trojan / Hysteria2",
+    "description": "原生适配 Apple Silicon (M 系列芯片)，支持终端代理环境变量一键配置与 TUN 接管。",
+    "downloadUrl": "https://github.com/mihomo-party-org/mihomo-party/releases",
+    "guideHref": "/blog/macos-mihomo-tun-guide/"
+  },
+  {
+    "platform": "iOS / iPadOS",
+    "client": "Shadowrocket（小火箭）",
+    "recommended": true,
+    "protocols": "全协议支持",
+    "description": "iOS 端最普及的代理工具，需使用非国区 Apple ID 在 App Store 购买下载。",
+    "downloadUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "guideHref": "/blog/ios-shadowrocket-apple-id-guide/"
+  },
+  {
+    "platform": "Android",
+    "client": "FlClash / Clash Meta for Android / NekoBox",
+    "recommended": true,
+    "protocols": "SS / VLESS / Trojan / Hysteria2 / sing-box",
+    "description": "开源无广告安卓客户端，支持分应用代理（白名单/黑名单）与订阅自动更新。",
+    "downloadUrl": "https://github.com/chen08209/FlClash/releases",
+    "guideHref": "/blog/android-client-split-tunneling/"
+  },
+  {
+    "platform": "路由器 / OpenWrt",
+    "client": "OpenClash / PassWall2 / ShellCrash",
+    "recommended": false,
+    "protocols": "Mihomo / sing-box / Xray",
+    "description": "适合家庭局域网多设备透明代理、智能电视与游戏主机加速。",
+    "downloadUrl": "https://github.com/vernesong/OpenClash/releases",
+    "guideHref": "/blog/airport-beginner-guide-2027/"
+  }
+]

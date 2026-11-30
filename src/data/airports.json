@@ -1,0 +1,2762 @@
+[
+  {
+    "slug": "invisible",
+    "name": "隐形人",
+    "badge": "综合评分 Top 1",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.9,
+    "lineType": "全 IEPL 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.2,
+    "startingTrafficGb": 80,
+    "billingCycle": "月付",
+    "uptime": "99.99%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "yxr888（全场通用 8 折优惠券）",
+    "affiliateUrl": "https://varnexa.invisibleaff.com/#/?code=JF4seZUy",
+    "summary": "隐形人采用全 IEPL 物理专线架构，亚太参考延迟约 18 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.99%。起步月付 ¥19.2（含 80GB 流量），套餐覆盖 80GB ~ 1.6TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IEPL 物理专线，晚高峰 0.8% 极低丢包，单节点峰值最高 2.5Gbps",
+      "全节点统一 1.0x 真实计费倍率，全程不限速，不限同时在线设备数",
+      "流媒体 4K/8K 与 ChatGPT / Claude / TikTok 原生纯净 IP 解锁"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "星耀风暴 365天不熄",
+        "price": "¥109.00 / 年",
+        "traffic": "80GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.00 / 月",
+        "traffic": "144GB / 月",
+        "devices": "月付 / 季付 / 半年付 ",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥48.00 / 月",
+        "traffic": "360GB / 月",
+        "devices": "月付 / 季付 / 半年付 ",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥105.00 / 月",
+        "traffic": "750GB / 月",
+        "devices": "月付 / 季付 / 半年付 ",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥185.00 / 月",
+        "traffic": "1.6TB / 月",
+        "devices": "月付 / 季付 / 半年付 ",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "twilight",
+    "name": "暮光加速",
+    "badge": "综合评分 Top 2",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.8,
+    "lineType": "全 IPLC 物理专线 / BGP 三网优化",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 70,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=3qqonTlH",
+    "summary": "暮光加速采用全 IPLC 物理专线 / BGP 三网优化架构，亚太参考延迟约 22 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥20（含 70GB 流量），套餐覆盖 70GB ~ 1.5TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 物理专线出口，单节点峰值 2.5Gbps",
+      "晚高峰 1.2% 优异丢包率",
+      "全 IPLC 物理专线通道，高峰不限速",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "暮光·年付轻量版",
+        "price": "¥109 / 年",
+        "traffic": "70 GB / 每30天刷新",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥20 / 月",
+        "traffic": "120 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40 / 月",
+        "traffic": "240 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100 / 月",
+        "traffic": "700 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥180 / 月",
+        "traffic": "1500 GB (1.5TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "breezenet",
+    "name": "微风网络 Breezenet",
+    "badge": "综合评分 Top 3",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.8,
+    "lineType": "全 IPLC 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 100,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "860 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "weifeng90（全场 9 折优惠券）",
+    "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=4KDOroY0",
+    "summary": "微风网络 Breezenet采用全 IPLC 物理专线架构，亚太参考延迟约 28 ms，节点带宽峰值可达 860 Mbps，在线率参考 99.95%。起步月付 ¥25（含 100GB 流量），套餐覆盖 100GB ~ 1.2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 物理专线通道，高峰不限速",
+      "晚高峰 1.8% 优异丢包表现",
+      "原生 IP 双 ISP 机房纯净出口，抗封锁强",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "清风 · 年付精算 (本站力荐)",
+        "price": "¥137 / 年",
+        "traffic": "100 GB / 每月额度",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25 / 月",
+        "traffic": "200 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥55 / 月",
+        "traffic": "500 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥125 / 月",
+        "traffic": "1200 GB (1.2TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥200 / 一次性",
+        "traffic": "270 GB · 永久有效",
+        "devices": "一次性买断 · 永不过期",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "flycat",
+    "name": "飞猫云",
+    "badge": "流媒体优选",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.7,
+    "lineType": "IPLC 高速物理专线 / 原生双 ISP",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 50,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "750 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "flycat888（9 折优惠码）",
+    "affiliateUrl": "https://flycat1.flycatvipaff.cc/#/?code=Os3T3OxW",
+    "summary": "飞猫云采用IPLC 高速物理专线 / 原生双 ISP架构，亚太参考延迟约 35 ms，节点带宽峰值可达 750 Mbps，在线率参考 99.95%。起步月付 ¥25（含 50GB 流量），套餐覆盖 50GB ~ 1.2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "原生 IP 双 ISP 机房纯净出口，抗封锁强",
+      "IPLC 高速物理专线，覆盖 15+ 全球地区节点",
+      "全线搭载旗舰级 IEPL/IPLC 物理专线，超低延迟与 99.9% 高可用 SLA",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "飞猫·学生版 (超低门槛)",
+        "price": "¥84 / 年",
+        "traffic": "50 GB / 每月额度",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25 / 月",
+        "traffic": "150 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥45 / 月",
+        "traffic": "300 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥85 / 月",
+        "traffic": "600 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥160 / 月",
+        "traffic": "1200 GB (1.2TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "dalaocloud",
+    "name": "大佬云",
+    "badge": "老牌稳定",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.7,
+    "lineType": "全 IPLC/IEPL 国际专线 / BGP 智能调度",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.99,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://vip.dalaocloud.com/#/?code=05KusH3b",
+    "summary": "大佬云采用全 IPLC/IEPL 国际专线 / BGP 智能调度架构，亚太参考延迟约 25 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥19.99（含 60GB 流量），套餐覆盖 60GB ~ 600GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线搭载旗舰级 IEPL/IPLC 物理专线，超低延迟与 99.9% 高可用 SLA",
+      "全节点统一 x1 真实倍率扣费，晚高峰大带宽绝不限速",
+      "千兆 BGP 多线融合调度 + IEPL/IPLC 跨境专线",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "年付活动包",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.99 / 月",
+        "traffic": "100GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥43.00 / 月",
+        "traffic": "300GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥73.00 / 月",
+        "traffic": "600GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "fei-v",
+    "name": "飞V",
+    "badge": "AI / 办公推荐",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.6,
+    "lineType": "BGP 优质高速入口 / IEPL / IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 65,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "720 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://varnexa.flyvaff.com/#/?code=IC0p64fi",
+    "summary": "飞V采用BGP 优质高速入口 / IEPL / IPLC 专线架构，亚太参考延迟约 38 ms，节点带宽峰值可达 720 Mbps，在线率参考 99.95%。起步月付 ¥25（含 65GB 流量），套餐覆盖 65GB ~ 1.8TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "千兆 BGP 多线融合调度 + IEPL/IPLC 跨境专线",
+      "全节点统一 1.0x 计费倍率，全程不限速",
+      "BGP 智能多网专线 + 穿云物理 IPLC 专线通道",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "FlyV 会员 - 年付标准轻量版",
+        "price": "¥99.00 / 年",
+        "traffic": "65 GB / 每月额度",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "380 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥110.00 / 月",
+        "traffic": "800 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥190.00 / 月",
+        "traffic": "1800 GB (1.8TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "lingdong",
+    "name": "灵动云",
+    "badge": "新手入门",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.6,
+    "lineType": "BGP 智能多网专线 / 穿云 IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 16,
+    "startingTrafficGb": 70,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "wsj888（全场 8 折优惠券）",
+    "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=QcRK6OPG",
+    "summary": "灵动云采用BGP 智能多网专线 / 穿云 IPLC 专线架构，亚太参考延迟约 34 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥16（含 70GB 流量），套餐覆盖 70GB ~ 1.5TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "BGP 智能多网专线 + 穿云物理 IPLC 专线通道",
+      "单节点峰值高达 2.5Gbps，全节点 1.0x 计费不虚标",
+      "全 IPLC 物理专线低延迟，单节点最高 2.5Gbps",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "灵动·穿云 (年度精选IPLC)",
+        "price": "¥99 / 年",
+        "traffic": "70 GB / 每30天额度",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥20 / 月",
+        "traffic": "100 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50 / 月",
+        "traffic": "300 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100 / 月",
+        "traffic": "700 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥180 / 月",
+        "traffic": "1500 GB (1.5TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "wavenet",
+    "name": "浪网 WaveNet",
+    "badge": "高速节点",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.6,
+    "lineType": "全 IPLC 物理专线 / BGP 多线融合调度",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 30,
+    "startingTrafficGb": 80,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=j468t9eF",
+    "summary": "浪网 WaveNet采用全 IPLC 物理专线 / BGP 多线融合调度架构，亚太参考延迟约 30 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥30（含 80GB 流量），套餐覆盖 80GB ~ 2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 物理专线低延迟，单节点最高 2.5Gbps",
+      "全节点统一 1.0x 倍率真实计费，不设峰值限速",
+      "核心骨干网 IEPL 专线集群 + SLA 连通性保障",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "浪网 年付标准",
+        "price": "¥119.00 / 年",
+        "traffic": "80 GB / 每30天刷新",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥30.00 / 月",
+        "traffic": "150 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥70.00 / 月",
+        "traffic": "400 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥120.00 / 月",
+        "traffic": "800 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥200.00 / 月",
+        "traffic": "2000 GB (2.0TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "laddercloud",
+    "name": "梯子云 LadderCloud",
+    "badge": "全平台适配",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.5,
+    "lineType": "BGP 三网智能优化 + 核心骨干 IEPL 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "680 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://varnexa.ladderaff.com/#/?code=KSmLLEnR",
+    "summary": "梯子云 LadderCloud采用BGP 三网智能优化 + 核心骨干 IEPL 专线架构，亚太参考延迟约 40 ms，节点带宽峰值可达 680 Mbps，在线率参考 99.95%。起步月付 ¥25（含 60GB 流量），套餐覆盖 60GB ~ 1.6TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "核心骨干网 IEPL 专线集群 + SLA 连通性保障",
+      "全网统一 1.0x 真实计费倍率，无恶性翻倍",
+      "全节点纯 IPLC 物理专线，端到端专用隧道直连境外机房",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "天梯随行 · 年度保活方案",
+        "price": "¥89.00 / 年",
+        "traffic": "60 GB / 每月自动刷新",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "125 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥60.00 / 月",
+        "traffic": "350 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥110.00 / 月",
+        "traffic": "750 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥190.00 / 月",
+        "traffic": "1600 GB (1.6TB) / 每月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "firefly",
+    "name": "Firefly机场",
+    "badge": "轻量低延迟",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.5,
+    "lineType": "端到端纯 IPLC 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "640 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "firefly（专属推荐优惠码）",
+    "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=Fes6j9rn",
+    "summary": "Firefly机场采用端到端纯 IPLC 物理专线架构，亚太参考延迟约 42 ms，节点带宽峰值可达 640 Mbps，在线率参考 99.95%。起步月付 ¥25（含 60GB 流量），套餐覆盖 60GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全节点纯 IPLC 物理专线，端到端专用隧道直连境外机房",
+      "覆盖香港(20)、日本(10)、新加坡(10)、美国(10)、台湾(10)等 50+ 节点",
+      "全 IPLC 专线 (港/台/新/日/美)，1000 Mbps 最大峰值带宽",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "Firefly年付版",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥45.00 / 月",
+        "traffic": "300 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥85.00 / 月",
+        "traffic": "600 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥150.00 / 月",
+        "traffic": "1000 GB (1.0TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "civet",
+    "name": "灵猫",
+    "badge": "性价比之选",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.5,
+    "lineType": "全 IPLC 国际专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 45,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "1251.7 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "lingmao（专属优惠码）",
+    "affiliateUrl": "https://vip02.civetaff.com/#/?code=kZlRw46w",
+    "summary": "灵猫采用全 IPLC 国际专线架构，亚太参考延迟约 36 ms，节点带宽峰值可达 1251.7 Mbps，在线率参考 99.95%。起步月付 ¥25（含 45GB 流量），套餐覆盖 45GB ~ 300GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 专线 (港/台/新/日/美)，1000 Mbps 最大峰值带宽",
+      "单节点最高下载 156.46 MB/s (1251.7 Mbps 满血千兆)",
+      "全 IPLC 专线晚高峰不限速，所有节点统一 x1 倍率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "灵猫·年付小包",
+        "price": "¥85.00 / 年",
+        "traffic": "45 GB / 月 (365天时长)",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥195.00 / 年",
+        "traffic": "150 GB / 月 (365天时长)",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥295.00 / 年",
+        "traffic": "300 GB / 月 (365天时长)",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥65.00 / 季",
+        "traffic": "150 GB / 月 (90天时长)",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥125.00 / 季",
+        "traffic": "300 GB / 月 (90天时长)",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "flashleap",
+    "name": "闪跃 FlashLeap",
+    "badge": "商务低延迟",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.5,
+    "lineType": "全 IPLC 专线网络",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 24,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "730 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "shanyue（专属优惠码）",
+    "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=FkCGEeaC",
+    "summary": "闪跃 FlashLeap采用全 IPLC 专线网络架构，亚太参考延迟约 33 ms，节点带宽峰值可达 730 Mbps，在线率参考 99.95%。起步月付 ¥24（含 60GB 流量），套餐覆盖 60GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 专线晚高峰不限速，所有节点统一 x1 倍率",
+      "覆盖香港、日本、新加坡、美国、台湾等亚洲低延迟节点",
+      "全 IPLC 专线节点速率 ×1 (绝不虚标扣量)",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "闪跃年付版",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥180.00 / 年",
+        "traffic": "120 GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥44.00 / 月",
+        "traffic": "300 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥84.00 / 月",
+        "traffic": "600 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "worryfree",
+    "name": "无忧链接",
+    "badge": "省心稳定",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.4,
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19,
+    "startingTrafficGb": 40,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "620 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "wuyou666（专属优惠码）",
+    "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=56A0RTpU",
+    "summary": "无忧链接采用全 IPLC 专线架构，亚太参考延迟约 45 ms，节点带宽峰值可达 620 Mbps，在线率参考 99.95%。起步月付 ¥19（含 40GB 流量），套餐覆盖 40GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 专线节点速率 ×1 (绝不虚标扣量)",
+      "年付低至 ¥79/年 (折合 ¥6.58/月)",
+      "全线采用旗舰级 IEPL/IPLC 国际物理专线，晚高峰 0 丢包稳定流畅",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "MINI链接",
+        "price": "¥79.00 / 年",
+        "traffic": "40 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.00 / 月",
+        "traffic": "100 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥33.00 / 月",
+        "traffic": "200 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥77.00 / 月",
+        "traffic": "500 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥117.00 / 月",
+        "traffic": "1000 GB (1TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "badge": "平价大流量",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.4,
+    "lineType": "全 IPLC/IEPL 国际物理专线 / BGP 高速调度",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 15,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://a01vipaff.liulianyunaff.com/#/?code=UrJ7H4Si",
+    "summary": "榴莲云采用全 IPLC/IEPL 国际物理专线 / BGP 高速调度架构，亚太参考延迟约 37 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥15（含 60GB 流量），套餐覆盖 50GB ~ 800GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线采用旗舰级 IEPL/IPLC 国际物理专线，晚高峰 0 丢包稳定流畅",
+      "全节点 1x 真实倍率扣费，单节点峰值最高 2.5Gbps，全程不限速",
+      "全线搭载新一代旗舰级 IEPL/IPLC 物理内网专线，晚高峰 0 丢包保障",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "金枕小包 · 年付特惠",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥15.00 / 月",
+        "traffic": "50GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.00 / 月",
+        "traffic": "140GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40.00 / 月",
+        "traffic": "260GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥60.00 / 月",
+        "traffic": "420GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "badge": "高速体验",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.4,
+    "lineType": "全 IPLC/IEPL 国际专线 / 原生双 ISP 出口",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.88,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://a01vipaff.shandianshuaff.com/#/?code=aaIZUXfY",
+    "summary": "闪电鼠采用全 IPLC/IEPL 国际专线 / 原生双 ISP 出口架构，亚太参考延迟约 48 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥19.88（含 60GB 流量），套餐覆盖 60GB ~ 500GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线搭载新一代旗舰级 IEPL/IPLC 物理内网专线，晚高峰 0 丢包保障",
+      "全节点统一 1x 真实倍率扣费，单节点峰值最高 2.5Gbps，全程不限速",
+      "全球优质原生/高速节点覆盖，全节点统一 1.0x 真实计费倍率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "限时钜惠小包",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.88 / 月",
+        "traffic": "100GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.88 / 月",
+        "traffic": "150GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥38.88 / 月",
+        "traffic": "250GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥68.88 / 月",
+        "traffic": "500GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "badge": "多地区覆盖",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.3,
+    "lineType": "全 IPLC/IEPL 国际专线 / 全球多线智能接入",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "670 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://a01vipaff.huanqiutiaff.com/#/?code=1TJh9vmR",
+    "summary": "环球梯采用全 IPLC/IEPL 国际专线 / 全球多线智能接入架构，亚太参考延迟约 52 ms，节点带宽峰值可达 670 Mbps，在线率参考 99.98%。起步月付 ¥19（含 60GB 流量），套餐覆盖 60GB ~ 1.2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全球优质原生/高速节点覆盖，全节点统一 1.0x 真实计费倍率",
+      "晚高峰大带宽保障，超低延迟抗抖动，4K/8K 视频秒开不卡顿",
+      "全线搭载旗舰级 IPLC 国际专线，BGP 三网智能调度优化与 VLESS 协议",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "环球学生套餐 🎓",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.00 / 月",
+        "traffic": "110GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥29.00 / 月",
+        "traffic": "200GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥39.00 / 月",
+        "traffic": "280GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥52.00 / 月",
+        "traffic": "420GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "shenxing",
+    "name": "神行加速",
+    "badge": "低延迟",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.3,
+    "lineType": "全 IPLC 物理专线 / BGP 三网优化 / VLESS 协议",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.88,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "sx0077",
+    "affiliateUrl": "https://a01vipaff.shenxingaff.com/#/?code=eLqnwBCM",
+    "summary": "神行加速采用全 IPLC 物理专线 / BGP 三网优化 / VLESS 协议架构，亚太参考延迟约 32 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥19.88（含 60GB 流量），套餐覆盖 60GB ~ 666GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线搭载旗舰级 IPLC 国际专线，BGP 三网智能调度优化与 VLESS 协议",
+      "单节点峰值带宽最高可达 2.5Gbps，全节点 1x 真实倍率扣费，晚高峰绝不限速",
+      "搭载优质 BGP + IEPL 国际高速专线与全光纤互联架构，晚高峰流畅不限速",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "神行 · 年付特惠版",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.88 / 月",
+        "traffic": "100GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.88 / 月",
+        "traffic": "150GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥38.88 / 月",
+        "traffic": "300GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥68.88 / 月",
+        "traffic": "666GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "badge": "流媒体解锁",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.3,
+    "lineType": "BGP 入口 + IEPL 高速专线 / 全光纤互联",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.88,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "650 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "yjx888",
+    "affiliateUrl": "https://a01vipaff.yunjiexianaff.com/#/?code=WVSnJ3V6",
+    "summary": "云界线采用BGP 入口 + IEPL 高速专线 / 全光纤互联架构，亚太参考延迟约 44 ms，节点带宽峰值可达 650 Mbps，在线率参考 99.98%。起步月付 ¥19.88（含 60GB 流量），套餐覆盖 60GB ~ 520GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "搭载优质 BGP + IEPL 国际高速专线与全光纤互联架构，晚高峰流畅不限速",
+      "全节点统一 1.0x 真实倍率扣费，全天候保障充足带宽冗余",
+      "IPLC 高端线路，全程不限速，所有节点 1 倍率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "云界线 · 年付特惠版",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥19.88 / 月",
+        "traffic": "100GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥24.88 / 月",
+        "traffic": "150GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥38.88 / 月",
+        "traffic": "300GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥68.88 / 月",
+        "traffic": "520GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "kuajie",
+    "name": "跨界云",
+    "badge": "跨境办公",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.3,
+    "lineType": "IPLC 高端专线网络",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "700 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "kuajie（专属优惠码）",
+    "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=VfWeYwHM",
+    "summary": "跨界云采用IPLC 高端专线网络架构，亚太参考延迟约 38 ms，节点带宽峰值可达 700 Mbps，在线率参考 99.95%。起步月付 ¥20（含 60GB 流量），套餐覆盖 60GB ~ 1.8TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "IPLC 高端线路，全程不限速，所有节点 1 倍率",
+      "官方自带年付 8折 / 两年 7折 / 三年 6折，优惠码可叠加",
+      "全 IPLC/IEPL 专线，最高 2.5Gbps 物理速率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "跨界年付版",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥150.00 / 年",
+        "traffic": "100 GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "支持 2 台设备",
+        "price": "¥43.00 / 季",
+        "traffic": "120 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥20.00 / 月",
+        "traffic": "120 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40.00 / 月",
+        "traffic": "330 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "stardream",
+    "name": "星岛梦 StarDream",
+    "badge": "AI 友好",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.3,
+    "lineType": "全 IEPL / IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "xdm888（专属优惠码）",
+    "affiliateUrl": "https://kfccbb.xingdaomeng.com/#/?code=JTRIWFim",
+    "summary": "星岛梦 StarDream采用全 IEPL / IPLC 专线架构，亚太参考延迟约 26 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥25（含 60GB 流量），套餐覆盖 60GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC/IEPL 专线，最高 2.5Gbps 物理速率",
+      "全节点 x1 真实倍率，晚高峰不降速",
+      "全 IEPL/IPLC 专线，单节点最高 2.5Gbps 满血速率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "星岛梦 · 高校套餐",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "300 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥70.00 / 月",
+        "traffic": "500 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥130.00 / 月",
+        "traffic": "1000 GB (1TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "lightspeed",
+    "name": "光速云 LightSpeed",
+    "badge": "4K 流畅",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.2,
+    "lineType": "全 IEPL / IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 69,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "gsy888（专属优惠码）",
+    "affiliateUrl": "https://mdlky.gsyaff.com/#/?code=6tRWbtgK",
+    "summary": "光速云 LightSpeed采用全 IEPL / IPLC 专线架构，亚太参考延迟约 39 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥25（含 69GB 流量），套餐覆盖 69GB ~ 900GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IEPL/IPLC 专线，单节点最高 2.5Gbps 满血速率",
+      "致敬斯诺克 147 永久买断不过期流量包 (¥147/247GB)",
+      "全 IPLC 专线 + vless 协议，增加备用直连节点",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "致敬斯诺克147永久套餐",
+        "price": "¥147.00 / 一次性",
+        "traffic": "247 GB (永久有效不过期)",
+        "devices": "不限在线设备",
+        "note": "一次性买断 · 永不过期方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥99.00 / 年",
+        "traffic": "69 GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "168 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥34.00 / 月",
+        "traffic": "238 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥68.00 / 月",
+        "traffic": "500 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "v2yun",
+    "name": "唯兔云（V2云）",
+    "badge": "高性价比",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.2,
+    "lineType": "全 IPLC / IEPL 专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 19.9,
+    "startingTrafficGb": 45,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "610 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "v2yun（专属优惠码）",
+    "affiliateUrl": "https://fast.v2yunvipaff.com/#/?code=xYEe8gyb",
+    "summary": "唯兔云（V2云）采用全 IPLC / IEPL 专线架构，亚太参考延迟约 46 ms，节点带宽峰值可达 610 Mbps，在线率参考 99.95%。起步月付 ¥19.9（含 45GB 流量），套餐覆盖 45GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "支持所有历史版本老旧客户端导入",
+      "节点稳定性高",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "不限在线设备",
+        "price": "¥19.90 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥29.90 / 月",
+        "traffic": "200 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥59.90 / 月",
+        "traffic": "500 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "u1s1",
+    "name": "U1S1（有一说一）",
+    "badge": "口碑平价",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.2,
+    "lineType": "BGP 三网智能优化 + IEPL 专线出口",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "630 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "u1s1（专属优惠码）",
+    "affiliateUrl": "https://pkdj7.vipaff.cc/#/?code=NMjmHbvu",
+    "summary": "U1S1（有一说一）采用BGP 三网智能优化 + IEPL 专线出口架构，亚太参考延迟约 42 ms，节点带宽峰值可达 630 Mbps，在线率参考 99.95%。起步月付 ¥20（含 60GB 流量），套餐覆盖 60GB ~ 1.5TB /月，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "所有节点倍率清晰标注",
+      "带宽实时仪表盘公示",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "不限在线设备",
+        "price": "¥20.00 / 月",
+        "traffic": "120 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40.00 / 月",
+        "traffic": "300 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100.00 / 月",
+        "traffic": "700 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥180.00 / 月",
+        "traffic": "1500 GB (1.5TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "jilianyun",
+    "name": "极连云",
+    "badge": "稳定连接",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.2,
+    "lineType": "全 IPLC 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 18,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "jly666（专属优惠码）",
+    "affiliateUrl": "https://kdjhao.jlyvipaff.com/#/?code=poyoU7mq",
+    "summary": "极连云采用全 IPLC 物理专线架构，亚太参考延迟约 38 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥18（含 60GB 流量），套餐覆盖 60GB ~ 1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 专线，单节点最大提供 2.5Gbps 速率",
+      "全节点 x1 倍率，晚高峰不限速",
+      "BGP 多线路智能调度 + 专线级出口架构，全程不限速",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "不限在线设备",
+        "price": "¥18.00 / 月",
+        "traffic": "100 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥32.00 / 月",
+        "traffic": "200 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥61.00 / 月",
+        "traffic": "500 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥122.00 / 月",
+        "traffic": "1000 GB (1.0TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "globalcloud",
+    "name": "全球云",
+    "badge": "全球节点",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.2,
+    "lineType": "BGP 多线路智能调度 + 专线级出口架构",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 59,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "qqy888（专属优惠码）",
+    "affiliateUrl": "https://sswdh.gcvipaff.com/#/?code=NE1AcNIX",
+    "summary": "全球云采用BGP 多线路智能调度 + 专线级出口架构架构，亚太参考延迟约 35 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥20（含 59GB 流量），套餐覆盖 59GB ~ 1.5TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "BGP 多线路智能调度 + 专线级出口架构，全程不限速",
+      "全节点流量统一 1.0x 真实计费，无放大比例",
+      "全套 IPLC 国际物理专线，单节点最高 2.5Gbps 速率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "不限在线设备",
+        "price": "¥20.00 / 月",
+        "traffic": "120 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40.00 / 月",
+        "traffic": "300 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100.00 / 月",
+        "traffic": "700 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥180.00 / 月",
+        "traffic": "1500 GB (1.5TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "badge": "轻量优选",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.1,
+    "lineType": "全套 IPLC 国际物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 18,
+    "startingTrafficGb": 50,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "gnt888（专属优惠码，可与官方年付折扣叠加）",
+    "affiliateUrl": "https://ggmq.gntaff.com/#/?code=RAJFvngV",
+    "summary": "光年梯采用全套 IPLC 国际物理专线架构，亚太参考延迟约 43 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥18（含 50GB 流量），套餐覆盖 50GB ~ 900GB /月，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全套 IPLC 国际物理专线，单节点最高 2.5Gbps 速率",
+      "所有节点统一 X1 真实倍率计费，晚高峰不限速不降速",
+      "全 IPLC/IEPL 物理专线接入 + 原生纯净双 ISP 出口",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "年付限时套餐",
+        "price": "¥89.00 / 年",
+        "traffic": "50 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥18.00 / 月",
+        "traffic": "110 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥34.00 / 月",
+        "traffic": "220 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥68.00 / 月",
+        "traffic": "450 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥130.00 / 月",
+        "traffic": "900 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "sogocloud",
+    "name": "Sogo云",
+    "badge": "日常主力",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.1,
+    "lineType": "全 IPLC / IEPL 物理专线 + 原生双 ISP",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://wzjc.sogoyunaff.cc/#/?code=2x2EywO9",
+    "summary": "Sogo云采用全 IPLC / IEPL 物理专线 + 原生双 ISP架构，亚太参考延迟约 46 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥25（含 60GB 流量），套餐覆盖 60GB ~ 1.1TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC/IEPL 物理专线接入 + 原生纯净双 ISP 出口",
+      "单节点最高 2.5Gbps 峰值带宽，全节点统一 x1 真实倍率",
+      "全内网 IPLC 物理专线架构，单节点最高 2.5Gbps",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "小包-年付版",
+        "price": "¥98.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥45.00 / 月",
+        "traffic": "350 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥80.00 / 月",
+        "traffic": "550 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥150.00 / 月",
+        "traffic": "1100 GB (1.1TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "yuzhou",
+    "name": "宇宙云 YuZhou",
+    "badge": "大流量套餐",
+    "category": [
+      "all",
+      "enterprise",
+      "streaming"
+    ],
+    "score": 9.1,
+    "lineType": "全内网 IPLC 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 25,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=wL7YStBa",
+    "summary": "宇宙云 YuZhou采用全内网 IPLC 物理专线架构，亚太参考延迟约 41 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥25（含 60GB 流量），套餐覆盖 60GB ~ 1.4TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全内网 IPLC 物理专线架构，单节点最高 2.5Gbps",
+      "全节点统一 x1 真实倍率计费，晚高峰高并发不限速",
+      "全 IEPL 物理专线，晚高峰 0.00% 极稳丢包，下行高达 168.30 MB/s",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "星云年付小包 (Annual Plan)",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥188.00 / 年",
+        "traffic": "120 GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "320 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100.00 / 月",
+        "traffic": "650 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "2mao",
+    "name": "二猫云 2mao",
+    "badge": "入门推荐",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.1,
+    "lineType": "全 IEPL 物理专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "2mao888（官方专属优惠码，可与年付折扣叠加享折上折）",
+    "affiliateUrl": "https://waaa.2maoyunaff.cc/#/?code=uHeyKG44",
+    "summary": "二猫云 2mao采用全 IEPL 物理专线架构，亚太参考延迟约 48 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥20（含 60GB 流量），套餐覆盖 60GB ~ 850GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IEPL 物理专线，晚高峰 0.00% 极稳丢包，下行高达 168.30 MB/s",
+      "全节点统一真实 X1 倍率，晚高峰并发不限速",
+      "全 IEPL 尊享专线高速流量，单节点最高 2.5Gbps",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "二猫年付小包",
+        "price": "¥96.00 / 年",
+        "traffic": "60 GB / 每月额度",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥20.00 / 月",
+        "traffic": "120 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥40.00 / 月",
+        "traffic": "260 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥80.00 / 月",
+        "traffic": "550 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥160.00 / 月",
+        "traffic": "850 GB / 每月额度",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "1fly",
+    "name": "一翻云 1fly",
+    "badge": "简洁稳定",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.1,
+    "lineType": "全 IEPL 尊享专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 20,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://wzjc.1flyunaff.cc/#/?code=F7eaT191",
+    "summary": "一翻云 1fly采用全 IEPL 尊享专线架构，亚太参考延迟约 49 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥20（含 60GB 流量），套餐覆盖 60GB ~ 1.2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IEPL 尊享专线高速流量，单节点最高 2.5Gbps",
+      "全节点 x1 真实倍率，晚高峰并发低延迟通道",
+      "全 IPLC 专线网络，最高 2.5Gbps 稳定速率",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "主推套餐 · 年付专属",
+        "price": "¥98.00 / 年",
+        "traffic": "60 GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥20.00 / 月",
+        "traffic": "150 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥35.00 / 月",
+        "traffic": "350 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥55.00 / 月",
+        "traffic": "600 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥95.00 / 月",
+        "traffic": "1200 GB (1.2TB) / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "edgenova",
+    "name": "边缘节点 EdgeNova",
+    "badge": "边缘加速",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.1,
+    "lineType": "全 IPLC 国际专线",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 15,
+    "startingTrafficGb": 120,
+    "billingCycle": "月付",
+    "uptime": "99.95%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "xk808（立享 8 折优惠券）",
+    "affiliateUrl": "https://work.edgenovaaff.cc/#/?code=z81zCfw1",
+    "summary": "边缘节点 EdgeNova采用全 IPLC 国际专线架构，亚太参考延迟约 21 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.95%。起步月付 ¥15（含 120GB 流量），套餐覆盖 45GB ~ 320GB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全 IPLC 专线网络，最高 2.5Gbps 稳定速率",
+      "本站 8 折专属优惠券: xk808",
+      "全线采用企业级 IEPL 物理内网专线，60+ 顶级核心节点直连",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "极界·标准套餐",
+        "price": "¥22.00 / 月",
+        "traffic": "120 GB / 月",
+        "devices": "不限在线设备",
+        "note": "月付 / 季付 / 年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥98.00 / 年",
+        "traffic": "45 GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥15.00 / 月",
+        "traffic": "60 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥35.00 / 月",
+        "traffic": "200 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "320 GB / 月",
+        "devices": "月付 / 季付 / 年付",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "kosing",
+    "name": "可信云",
+    "badge": "稳定办公",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 9.1,
+    "lineType": "全 IEPL 国际专线 / 60+ 顶级骨干节点",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 15,
+    "startingTrafficGb": 60,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "610 Mbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://work.kosingaff.com/#/?code=BNsA58Es",
+    "summary": "可信云采用全 IEPL 国际专线 / 60+ 顶级骨干节点架构，亚太参考延迟约 45 ms，节点带宽峰值可达 610 Mbps，在线率参考 99.98%。起步月付 ¥15（含 60GB 流量），套餐覆盖 60GB ~ 1.2TB /月 + 永久买断包，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线采用企业级 IEPL 物理内网专线，60+ 顶级核心节点直连",
+      "覆盖香港、台湾、新加坡、日本、美国等核心地区，晚高峰稳定抗抖动",
+      "全线搭载 IPLC 国际高速专线网络，单节点峰值最高 2.5Gbps 稳定速率",
+      "全节点统一 1.0x 真实计费倍率，晚高峰大带宽绝不限速"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "可信云年费小礼包",
+        "price": "¥96.00 / 年",
+        "traffic": "60GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥15.00 / 月",
+        "traffic": "60GB / 月",
+        "devices": "月付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "150GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "300GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥100.00 / 月",
+        "traffic": "600GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "sujie",
+    "name": "速界 SuJie",
+    "badge": "高速中转",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 8.8,
+    "lineType": "全 IPLC 物理专线网络 / 峰值最高 2.5Gbps",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 15,
+    "startingTrafficGb": 50,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://work.speedworldaff.cc/#/?code=wSjLCpIf",
+    "summary": "速界 SuJie采用全 IPLC 物理专线网络 / 峰值最高 2.5Gbps架构，亚太参考延迟约 47 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥15（含 50GB 流量），套餐覆盖 50GB ~ 1TB /月，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线搭载 IPLC 国际高速专线网络，单节点峰值最高 2.5Gbps 稳定速率",
+      "所有节点统一 1.0x 真实倍率扣费，晚高峰时段绝不降速",
+      "全线采用旗舰级 IEPL 物理专线，单节点峰值最高至 2.5Gbps 极致大带宽",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "单月试用15元 🍃",
+        "price": "¥15.00 / 月",
+        "traffic": "50GB / 月",
+        "devices": "不限在线设备",
+        "note": "月付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥90.00 / 年",
+        "traffic": "70GB / 月",
+        "devices": "年付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥25.00 / 月",
+        "traffic": "130GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥50.00 / 月",
+        "traffic": "260GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥99.00 / 月",
+        "traffic": "550GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  },
+  {
+    "slug": "kuaili",
+    "name": "快狸 KuaiLi",
+    "badge": "备用首选",
+    "category": [
+      "all",
+      "beginner",
+      "enterprise",
+      "streaming",
+      "value"
+    ],
+    "score": 8.8,
+    "lineType": "全 IEPL 国际高速物理专线 / 智能择优路由",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "VLESS",
+      "Hysteria2"
+    ],
+    "startingPrice": 15,
+    "startingTrafficGb": 30,
+    "billingCycle": "月付",
+    "uptime": "99.98%",
+    "peakSpeed": "2.5 Gbps",
+    "streaming": "Netflix 4K / Disney+ / YouTube 8K / TikTok 原生解锁 · ChatGPT / Claude / Gemini",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "coupon": "官网直通周期折扣",
+    "affiliateUrl": "https://work.kuailicloud.cc/#/?code=gVGJa0Mp",
+    "summary": "快狸 KuaiLi采用全 IEPL 国际高速物理专线 / 智能择优路由架构，亚太参考延迟约 50 ms，节点带宽峰值可达 2.5 Gbps，在线率参考 99.98%。起步月付 ¥15（含 30GB 流量），套餐覆盖 30GB ~ 1TB /月，支持 ChatGPT / Claude / Gemini 与主流 4K 流媒体解锁。",
+    "pros": [
+      "全线采用旗舰级 IEPL 物理专线，单节点峰值最高至 2.5Gbps 极致大带宽",
+      "智能路由自动择优调度，全节点统一 1x 真实计费倍率，晚高峰稳定顺滑不降速",
+      "支持不限制同时在线设备数，多终端/软路由协同无忧"
+    ],
+    "cons": [
+      "实际速度受本地宽带运营商（电信/联通/移动）与晚高峰路由影响，建议先月付实测",
+      "部分冷门地区或高倍率节点流量规则请以客户端订阅说明为准"
+    ],
+    "plans": [
+      {
+        "name": "森狸年付小套餐 🌲",
+        "price": "¥120.00 / 年",
+        "traffic": "30GB / 月",
+        "devices": "不限在线设备",
+        "note": "年付方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥15.00 / 月",
+        "traffic": "50GB / 月",
+        "devices": "月付",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥22.00 / 月",
+        "traffic": "100GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥35.00 / 月",
+        "traffic": "250GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      },
+      {
+        "name": "不限在线设备",
+        "price": "¥95.00 / 月",
+        "traffic": "500GB / 月",
+        "devices": "月付 / 季付 / 半年 /",
+        "note": "➔方案"
+      }
+    ]
+  }
+]

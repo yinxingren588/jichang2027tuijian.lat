@@ -1,0 +1,53 @@
+{
+  "siteName": "2027机场推荐",
+  "brandTitle": "2027机场推荐 · 实测与选型指南",
+  "domain": "jichang2027tuijian.lat",
+  "siteUrl": "https://jichang2027tuijian.lat",
+  "language": "zh-CN",
+  "locale": "zh_CN",
+  "defaultTitle": "2027机场推荐：稳定专线机场对比、VPN测评与客户端教程｜jichang2027tuijian.lat",
+  "defaultDescription": "jichang2027tuijian.lat 专注于 2027 年优质机场推荐、IEPL/IPLC 专线对比、晚高峰实测可用率、套餐价格分析与科学上网客户端教程，助你快速挑选稳定可靠的梯子服务。",
+  "defaultKeywords": "机场推荐,2027机场推荐,VPN推荐,梯子推荐,机场对比,专线机场,科学上网指南,jichang2027tuijian.lat",
+  "author": "2027机场观察编辑部",
+  "email": "contact@jichang2027tuijian.lat",
+  "updatedAt": "2026-11-30",
+  "year": "2027",
+  "nav": [
+    { "label": "首页", "href": "/" },
+    { "label": "2027榜单", "href": "/rankings/" },
+    { "label": "横向对比", "href": "/compare/" },
+    { "label": "客户端教程", "href": "/guides/" },
+    { "label": "实用工具", "href": "/tools/" },
+    { "label": "博客文章", "href": "/blog/" },
+    { "label": "常见问题", "href": "/faq/" }
+  ],
+  "footerLinks": [
+    {
+      "title": "榜单与评测",
+      "links": [
+        { "label": "2027 综合推荐榜", "href": "/rankings/" },
+        { "label": "价格与流量横向对比", "href": "/compare/" },
+        { "label": "高性价比/平价推荐", "href": "/rankings/#value" },
+        { "label": "专线稳定商务推荐", "href": "/rankings/#enterprise" }
+      ]
+    },
+    {
+      "title": "教程与工具",
+      "links": [
+        { "label": "新手 5 分钟入门", "href": "/blog/airport-beginner-guide-2027/" },
+        { "label": "全平台客户端下载", "href": "/guides/" },
+        { "label": "Base64 / 性价比计算器", "href": "/tools/" },
+        { "label": "常见避坑与防骗指南", "href": "/blog/airport-scam-prevention/" }
+      ]
+    },
+    {
+      "title": "站点信息",
+      "links": [
+        { "label": "常见问题 (FAQ)", "href": "/faq/" },
+        { "label": "关于与评测标准", "href": "/about/" },
+        { "label": "免责声明", "href": "/disclaimer/" },
+        { "label": "RSS 订阅", "href": "/rss.xml" }
+      ]
+    }
+  ]
+}

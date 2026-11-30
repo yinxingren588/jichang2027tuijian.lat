@@ -1,0 +1,13 @@
+{
+  "name": "jichang2027tuijian-blog",
+  "version": "1.0.0",
+  "description": "2027 机场推荐与科学上网测评博客静态框架 (jichang2027tuijian.lat)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node preview.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

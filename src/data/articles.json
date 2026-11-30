@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "airport-beginner-guide-2027",
+    "title": "2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅",
+    "description": "零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。",
+    "category": "新手教程",
+    "date": "2026-11-30",
+    "readTime": "6 分钟",
+    "tags": ["新手入门", "机场推荐", "订阅导入"],
+    "sections": [
+      {
+        "heading": "第一步：明确需求与预算",
+        "body": "在购买任何机场套餐前，先确认自己的核心场景：如果只是日常查阅资料和轻量使用 AI，10–20 元/月的百 G 套餐已经足够；如果需要高频观看 4K 视频、远程开发或团队协作，建议选择 25–50 元档位的 IEPL/IPLC 专线机场。"
+      },
+      {
+        "heading": "第二步：优先月付试错，切忌盲目年付",
+        "body": "不同地区的电信、联通、移动宽带对同一家机场的体验差异很大。先购买一个月套餐，在晚间 20:00–23:00 高峰期实测延迟与 4K 加载速度，确认稳定后再考虑长周期折扣。"
+      },
+      {
+        "heading": "第三步：下载正规客户端并导入订阅",
+        "body": "Windows 与 macOS 推荐使用开源的 Clash Verge Rev 或 Mihomo Party；iOS 使用 Shadowrocket；Android 推荐 FlClash 或 NekoBox。复制机场后台提供的订阅链接，在客户端的「订阅/配置」页面粘贴导入，然后开启「规则模式（Rule）」与「系统代理」即可使用。"
+      }
+    ]
+  },
+  {
+    "slug": "airport-scam-prevention",
+    "title": "机场防坑与防跑路指南：避开这 5 类高风险特征",
+    "description": "汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。",
+    "category": "避坑指南",
+    "date": "2026-11-28",
+    "readTime": "5 分钟",
+    "tags": ["避坑", "防跑路", "安全"],
+    "sections": [
+      {
+        "heading": "警惕超低价「永久/不限流量」宣传",
+        "body": "跨境带宽与专线服务器均有刚性成本。宣称 9.9 元包年或不限流量的服务，往往伴随严重超售、限速或短期跑路风险。"
+      },
+      {
+        "heading": "切勿安装来源不明的定制客户端",
+        "body": "尽量只从 GitHub 官方仓库或 Apple App Store 下载通用代理客户端，避免下载来源不明的「专版 EXE/APK」安装包。"
+      },
+      {
+        "heading": "保留备用机场与独立邮箱",
+        "body": "注册机场账号时建议使用独立常用邮箱（不要与其他重要网站共用密码），同时准备一家按量付费的备用机场，防止主力节点临时维护时失联。"
+      }
+    ]
+  },
+  {
+    "slug": "windows-clash-verge-rev-guide",
+    "title": "Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解",
+    "description": "详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。",
+    "category": "客户端教程",
+    "date": "2026-11-25",
+    "readTime": "7 分钟",
+    "tags": ["Windows", "Clash Verge Rev", "TUN模式"],
+    "sections": [
+      {
+        "heading": "系统代理与 TUN 模式的区别",
+        "body": "系统代理仅接管遵循系统 Proxy 设置的浏览器和应用；而 TUN 模式通过虚拟网卡接管全局流量，适合终端命令行（Git/Docker/pip/npm）、游戏及不走系统代理的桌面软件。"
+      },
+      {
+        "heading": "开启 TUN 模式的正确步骤",
+        "body": "在 Clash Verge Rev 设置中先安装服务模式（Service Mode），随后打开「虚拟网卡模式（TUN）」开关即可。若遇到内网公司网站访问异常，可在覆写规则中将内网段加入直连。"
+      }
+    ]
+  },
+  {
+    "slug": "ios-shadowrocket-apple-id-guide",
+    "title": "iOS 小火箭 Shadowrocket 下载与美区 Apple ID 安全注意事项",
+    "description": "介绍非国区 Apple ID 的正确登录方式（切勿登录 iCloud），以及 Shadowrocket 订阅更新与分流配置要点。",
+    "category": "客户端教程",
+    "date": "2026-11-22",
+    "readTime": "5 分钟",
+    "tags": ["iOS", "Shadowrocket", "Apple ID"],
+    "sections": [
+      {
+        "heading": "仅在 App Store 登录，切勿登录系统 iCloud",
+        "body": "使用外区账号下载应用时，务必只打开 App Store 右上角头像进行切换登录；绝对不要在手机「设置」顶部的 Apple ID / iCloud 处登录他人共享账号，以免造成设备锁死或隐私同步泄漏。"
+      },
+      {
+        "heading": "开启订阅自动更新",
+        "body": "在 Shadowrocket 设置中开启「打开时更新订阅」与「后台更新」，确保机场节点域名或端口变更后能第一时间同步。"
+      }
+    ]
+  },
+  {
+    "slug": "macos-mihomo-tun-guide",
+    "title": "macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置",
+    "description": "介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。",
+    "category": "客户端教程",
+    "date": "2026-11-20",
+    "readTime": "5 分钟",
+    "tags": ["macOS", "Mihomo Party", "TUN模式"],
+    "sections": [
+      {
+        "heading": "为什么推荐 Mihomo Party",
+        "body": "Mihomo Party 原生支持 Apple Silicon (M1/M2/M3/M4) 芯片，界面简洁且内置完整的覆写规则与终端环境变量一键复制功能。"
+      },
+      {
+        "heading": "开启 TUN 模式接管终端流量",
+        "body": "在设置中授权并开启 TUN 模式后，Git、Homebrew、Docker、npm 与 pip 等命令行工具无需额外设置 HTTP_PROXY 即可稳定走分流规则。"
+      }
+    ]
+  },
+  {
+    "slug": "android-client-split-tunneling",
+    "title": "Android 安卓端代理配置：FlClash 与分应用代理教程",
+    "description": "讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。",
+    "category": "客户端教程",
+    "date": "2026-11-18",
+    "readTime": "4 分钟",
+    "tags": ["Android", "FlClash", "分应用代理"],
+    "sections": [
+      {
+        "heading": "配置分应用代理避免国内应用异常",
+        "body": "在安卓客户端中开启「访问控制 / 分应用代理」，可将网银、政务及常用国内支付软件加入绕过名单（黑名单），兼顾流畅度与兼容性。"
+      },
+      {
+        "heading": "电池优化与后台保活",
+        "body": "在系统「应用信息 → 电池」中将代理客户端设为「不受限制」，防止锁屏后后台 VPN 服务被系统休眠断开。"
+      }
+    ]
+  }
+]

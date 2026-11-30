@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>2027机场推荐</title>
+  <link>https://jichang2027tuijian.lat/</link>
+  <description>jichang2027tuijian.lat 专注于 2027 年优质机场推荐、IEPL/IPLC 专线对比、晚高峰实测可用率、套餐价格分析与科学上网客户端教程，助你快速挑选稳定可靠的梯子服务。</description>
+  <language>zh-CN</language>
+    <item>
+    <title>2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅</title>
+    <link>https://jichang2027tuijian.lat/blog/airport-beginner-guide-2027/</link>
+    <description>零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。</description>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>机场防坑与防跑路指南：避开这 5 类高风险特征</title>
+    <link>https://jichang2027tuijian.lat/blog/airport-scam-prevention/</link>
+    <description>汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。</description>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解</title>
+    <link>https://jichang2027tuijian.lat/blog/windows-clash-verge-rev-guide/</link>
+    <description>详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。</description>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>iOS 小火箭 Shadowrocket 下载与美区 Apple ID 安全注意事项</title>
+    <link>https://jichang2027tuijian.lat/blog/ios-shadowrocket-apple-id-guide/</link>
+    <description>介绍非国区 Apple ID 的正确登录方式（切勿登录 iCloud），以及 Shadowrocket 订阅更新与分流配置要点。</description>
+    <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置</title>
+    <link>https://jichang2027tuijian.lat/blog/macos-mihomo-tun-guide/</link>
+    <description>介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。</description>
+    <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Android 安卓端代理配置：FlClash 与分应用代理教程</title>
+    <link>https://jichang2027tuijian.lat/blog/android-client-split-tunneling/</link>
+    <description>讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。</description>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
