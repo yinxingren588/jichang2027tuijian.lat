@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置｜2027机场推荐</title>
-  <meta name="description" content="介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。">
-  <meta name="keywords" content="机场推荐,2027机场推荐,VPN推荐,梯子推荐,机场对比,专线机场,科学上网指南,jichang2027tuijian.lat">
+  <title>macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速｜2027机场推荐</title>
+  <meta name="description" content="针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。">
+  <meta name="keywords" content="macOS,Mihomo Party,终端代理">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichang2027tuijian.lat/blog/macos-mihomo-tun-guide/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/logo.svg">
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="2027机场推荐">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置｜2027机场推荐">
-  <meta property="og:description" content="介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。">
+  <meta property="og:title" content="macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速｜2027机场推荐">
+  <meta property="og:description" content="针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。">
   <meta property="og:url" content="https://jichang2027tuijian.lat/blog/macos-mihomo-tun-guide/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置｜2027机场推荐">
-  <meta name="twitter:description" content="介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。">
+  <meta name="twitter:title" content="macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速｜2027机场推荐">
+  <meta name="twitter:description" content="针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。">
   <link rel="stylesheet" href="/assets/css/style.css">
-  
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速","description":"针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"2027机场观察编辑部"},"publisher":{"@type":"Organization","name":"2027机场推荐","url":"https://jichang2027tuijian.lat"},"mainEntityOfPage":"https://jichang2027tuijian.lat/blog/macos-mihomo-tun-guide/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichang2027tuijian.lat/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://jichang2027tuijian.lat/blog/"},{"@type":"ListItem","position":3,"name":"macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速","item":"https://jichang2027tuijian.lat/blog/macos-mihomo-tun-guide/"}]}]</script>
 </head>
 <body>
   <header class="site-header">
@@ -41,26 +41,43 @@
       <div class="container">
         <div class="page-head">
           <div class="breadcrumb"><a href="/">首页</a> / <a href="/blog/">博客文章</a> / 客户端教程</div>
-          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-20 · 5 分钟</span>
-          <h1>macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置</h1>
-          <p class="section-sub">介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。</p>
+          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-28 · 预计阅读 6 分钟</span>
+          <h1>macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速</h1>
+          <p class="section-sub">针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。</p>
+          <div class="tag-row">
+            <span class="badge">#macOS</span><span class="badge">#Mihomo Party</span><span class="badge">#终端代理</span>
+          </div>
         </div>
         <article class="prose">
-          <h2>为什么推荐 Mihomo Party</h2><p>Mihomo Party 原生支持 Apple Silicon (M1/M2/M3/M4) 芯片，界面简洁且内置完整的覆写规则与终端环境变量一键复制功能。</p><h2>开启 TUN 模式接管终端流量</h2><p>在设置中授权并开启 TUN 模式后，Git、Homebrew、Docker、npm 与 pip 等命令行工具无需额外设置 HTTP_PROXY 即可稳定走分流规则。</p>
+          <nav class="toc-box" aria-label="文章目录">
+          <div class="toc-title">本文目录</div>
+          <ol class="toc-list">
+            <li><a href="#sec-0">一、为什么 macOS 首选 Mihomo Party</a></li><li><a href="#sec-1">二、安装提示「已损坏」与 TUN 授权处理</a></li>
+          </ol>
+        </nav>
+          
+            <h2 id="sec-0">一、为什么 macOS 首选 Mihomo Party</h2>
+            <p>Mihomo Party 基于现代跨平台框架与最新 Mihomo 内核构建，提供 Apple Silicon 原生 ARM64 安装包，内置轻量覆写、分流可视化与一键复制终端代理环境变量（<code>export https_proxy=...</code>），同时支持系统级 TUN 接管。</p>
+            
+            
+            <h2 id="sec-1">二、安装提示「已损坏」与 TUN 授权处理</h2>
+            <p>首次运行部分 GitHub 开源应用时若触发 macOS Gatekeeper 提示，可在终端执行 <code>xattr -cr /Applications/Mihomo\ Party.app</code> 后正常打开。开启 TUN 模式时输入开机密码授权内核权限，即可让 Homebrew、Docker Desktop、Git 与 Xcode 无缝走规则分流。</p>
+            
+            
         </article>
         <section class="section">
           <div class="section-head"><h2>继续阅读</h2><a href="/blog/" class="more-link">全部文章 →</a></div>
           <div class="grid-2">
             
               <article class="card">
-                <span class="badge">新手教程</span>
-                <h3><a href="/blog/airport-beginner-guide-2027/">2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅</a></h3>
-                <p>零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。</p>
+                <span class="badge">选型指南</span>
+                <h3><a href="/blog/airport-selection-guide-2027/">2027 机场推荐与科学上网选型完整指南：从线路架构到避坑实操</a></h3>
+                <p>系统拆解 2027 年主流机场的 IEPL/IPLC 专线架构、三网入口匹配、计费倍率陷阱与多维度实测方法，助你一次性选对稳定主力服务。</p>
               </article>
               <article class="card">
-                <span class="badge">避坑指南</span>
-                <h3><a href="/blog/airport-scam-prevention/">机场防坑与防跑路指南：避开这 5 类高风险特征</a></h3>
-                <p>汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。</p>
+                <span class="badge">网络原理</span>
+                <h3><a href="/blog/iplc-vs-iepl-vs-bgp-relay/">深度解析：IPLC、IEPL 物理专线与普通 BGP 中转机场到底差在哪？</a></h3>
+                <p>从底层路由路径、公网防火墙穿行机制、延迟抖动与抗干扰能力四个维度，讲透 IPLC、IEPL 与公网中转的核心差异。</p>
               </article>
           </div>
         </section>
@@ -96,7 +113,7 @@
       </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-11-30</span>
+        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-12-04</span>
         <span><a href="/sitemap/">网站地图</a> · <a href="/sitemap.xml">Sitemap XML</a> · <a href="/disclaimer/">免责声明</a></span>
       </div>
     </div>

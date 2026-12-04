@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Android 安卓端代理配置：FlClash 与分应用代理教程｜2027机场推荐</title>
-  <meta name="description" content="讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。">
-  <meta name="keywords" content="机场推荐,2027机场推荐,VPN推荐,梯子推荐,机场对比,专线机场,科学上网指南,jichang2027tuijian.lat">
+  <title>Android 安卓代理优化：FlClash 分应用代理与后台防杀教程｜2027机场推荐</title>
+  <meta name="description" content="讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。">
+  <meta name="keywords" content="Android,FlClash,分应用代理">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichang2027tuijian.lat/blog/android-client-split-tunneling/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/logo.svg">
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="2027机场推荐">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="Android 安卓端代理配置：FlClash 与分应用代理教程｜2027机场推荐">
-  <meta property="og:description" content="讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。">
+  <meta property="og:title" content="Android 安卓代理优化：FlClash 分应用代理与后台防杀教程｜2027机场推荐">
+  <meta property="og:description" content="讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。">
   <meta property="og:url" content="https://jichang2027tuijian.lat/blog/android-client-split-tunneling/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Android 安卓端代理配置：FlClash 与分应用代理教程｜2027机场推荐">
-  <meta name="twitter:description" content="讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。">
+  <meta name="twitter:title" content="Android 安卓代理优化：FlClash 分应用代理与后台防杀教程｜2027机场推荐">
+  <meta name="twitter:description" content="讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。">
   <link rel="stylesheet" href="/assets/css/style.css">
-  
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Android 安卓代理优化：FlClash 分应用代理与后台防杀教程","description":"讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。","datePublished":"2026-11-24","dateModified":"2026-11-24","author":{"@type":"Organization","name":"2027机场观察编辑部"},"publisher":{"@type":"Organization","name":"2027机场推荐","url":"https://jichang2027tuijian.lat"},"mainEntityOfPage":"https://jichang2027tuijian.lat/blog/android-client-split-tunneling/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichang2027tuijian.lat/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://jichang2027tuijian.lat/blog/"},{"@type":"ListItem","position":3,"name":"Android 安卓代理优化：FlClash 分应用代理与后台防杀教程","item":"https://jichang2027tuijian.lat/blog/android-client-split-tunneling/"}]}]</script>
 </head>
 <body>
   <header class="site-header">
@@ -41,26 +41,43 @@
       <div class="container">
         <div class="page-head">
           <div class="breadcrumb"><a href="/">首页</a> / <a href="/blog/">博客文章</a> / 客户端教程</div>
-          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-18 · 4 分钟</span>
-          <h1>Android 安卓端代理配置：FlClash 与分应用代理教程</h1>
-          <p class="section-sub">讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。</p>
+          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-24 · 预计阅读 5 分钟</span>
+          <h1>Android 安卓代理优化：FlClash 分应用代理与后台防杀教程</h1>
+          <p class="section-sub">讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。</p>
+          <div class="tag-row">
+            <span class="badge">#Android</span><span class="badge">#FlClash</span><span class="badge">#分应用代理</span>
+          </div>
         </div>
         <article class="prose">
-          <h2>配置分应用代理避免国内应用异常</h2><p>在安卓客户端中开启「访问控制 / 分应用代理」，可将网银、政务及常用国内支付软件加入绕过名单（黑名单），兼顾流畅度与兼容性。</p><h2>电池优化与后台保活</h2><p>在系统「应用信息 → 电池」中将代理客户端设为「不受限制」，防止锁屏后后台 VPN 服务被系统休眠断开。</p>
+          <nav class="toc-box" aria-label="文章目录">
+          <div class="toc-title">本文目录</div>
+          <ol class="toc-list">
+            <li><a href="#sec-0">一、善用分应用代理（绕过国内高频应用）</a></li><li><a href="#sec-1">二、解决锁屏后断连：电池优化与后台锁定</a></li>
+          </ol>
+        </nav>
+          
+            <h2 id="sec-0">一、善用分应用代理（绕过国内高频应用）</h2>
+            <p>部分国内银行、政务和外卖软件在检测到全局 VPN 接口后会弹出安全提示或定位异常。在 FlClash 或 Clash Meta for Android 中开启「访问控制（绕过模式/黑名单）」，勾选国内银行、微信、支付宝及本地生活 App，即可让它们完全绕过虚拟网卡直连，兼顾流畅与安全。</p>
+            
+            
+            <h2 id="sec-1">二、解决锁屏后断连：电池优化与后台锁定</h2>
+            <p>国产安卓系统（MIUI/HyperOS、ColorOS、HarmonyOS）默认会对后台网络进程进行省电休眠。请在系统「设置 → 应用管理 → 电池」中将客户端设为「无限制/不优化」，并在多任务界面下拉锁定该应用。</p>
+            
+            
         </article>
         <section class="section">
           <div class="section-head"><h2>继续阅读</h2><a href="/blog/" class="more-link">全部文章 →</a></div>
           <div class="grid-2">
             
               <article class="card">
-                <span class="badge">新手教程</span>
-                <h3><a href="/blog/airport-beginner-guide-2027/">2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅</a></h3>
-                <p>零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。</p>
+                <span class="badge">选型指南</span>
+                <h3><a href="/blog/airport-selection-guide-2027/">2027 机场推荐与科学上网选型完整指南：从线路架构到避坑实操</a></h3>
+                <p>系统拆解 2027 年主流机场的 IEPL/IPLC 专线架构、三网入口匹配、计费倍率陷阱与多维度实测方法，助你一次性选对稳定主力服务。</p>
               </article>
               <article class="card">
-                <span class="badge">避坑指南</span>
-                <h3><a href="/blog/airport-scam-prevention/">机场防坑与防跑路指南：避开这 5 类高风险特征</a></h3>
-                <p>汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。</p>
+                <span class="badge">网络原理</span>
+                <h3><a href="/blog/iplc-vs-iepl-vs-bgp-relay/">深度解析：IPLC、IEPL 物理专线与普通 BGP 中转机场到底差在哪？</a></h3>
+                <p>从底层路由路径、公网防火墙穿行机制、延迟抖动与抗干扰能力四个维度，讲透 IPLC、IEPL 与公网中转的核心差异。</p>
               </article>
           </div>
         </section>
@@ -96,7 +113,7 @@
       </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-11-30</span>
+        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-12-04</span>
         <span><a href="/sitemap/">网站地图</a> · <a href="/sitemap.xml">Sitemap XML</a> · <a href="/disclaimer/">免责声明</a></span>
       </div>
     </div>

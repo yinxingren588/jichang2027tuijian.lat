@@ -1,123 +1,244 @@
 [
   {
-    "slug": "airport-beginner-guide-2027",
-    "title": "2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅",
-    "description": "零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。",
-    "category": "新手教程",
-    "date": "2026-11-30",
-    "readTime": "6 分钟",
-    "tags": ["新手入门", "机场推荐", "订阅导入"],
+    "slug": "airport-selection-guide-2027",
+    "title": "2027 机场推荐与科学上网选型完整指南：从线路架构到避坑实操",
+    "description": "系统拆解 2027 年主流机场的 IEPL/IPLC 专线架构、三网入口匹配、计费倍率陷阱与多维度实测方法，助你一次性选对稳定主力服务。",
+    "category": "选型指南",
+    "date": "2026-12-04",
+    "readTime": "8 分钟",
+    "tags": ["机场推荐", "2027选型", "IEPL专线", "避坑指南"],
     "sections": [
       {
-        "heading": "第一步：明确需求与预算",
-        "body": "在购买任何机场套餐前，先确认自己的核心场景：如果只是日常查阅资料和轻量使用 AI，10–20 元/月的百 G 套餐已经足够；如果需要高频观看 4K 视频、远程开发或团队协作，建议选择 25–50 元档位的 IEPL/IPLC 专线机场。"
+        "heading": "一、2027 年网络代理环境的变化与选型逻辑",
+        "body": "随着跨境网络流量特征检测持续升级，早期依赖单一公网直连或廉价 VPS 转发的服务在晚高峰已很难维持稳定可用率。2027 年挑选优质机场的核心逻辑已经从「单纯比拼低价」转向「线路架构稳定性、入口冗余度与落地 IP 纯净度」三者的平衡。",
+        "bullets": [
+          "主力办公与开发场景：优先选择具备 IEPL/IPLC 物理专线、支持 BGP 多线智能入口的服务，预算通常在 ¥20–¥50/月。",
+          "轻度查阅与备用容灾：可选择三网优化中转或永不过期按量包，月付 ¥10–¥20 即可满足百 G 级日常需求。",
+          "AI 与流媒体重度用户：必须核实日本、新加坡、美国落地机是否具备双 ISP 或住宅级纯净 IP，避免 ChatGPT 降智或 Netflix 锁区。"
+        ]
       },
       {
-        "heading": "第二步：优先月付试错，切忌盲目年付",
-        "body": "不同地区的电信、联通、移动宽带对同一家机场的体验差异很大。先购买一个月套餐，在晚间 20:00–23:00 高峰期实测延迟与 4K 加载速度，确认稳定后再考虑长周期折扣。"
-      },
-      {
-        "heading": "第三步：下载正规客户端并导入订阅",
-        "body": "Windows 与 macOS 推荐使用开源的 Clash Verge Rev 或 Mihomo Party；iOS 使用 Shadowrocket；Android 推荐 FlClash 或 NekoBox。复制机场后台提供的订阅链接，在客户端的「订阅/配置」页面粘贴导入，然后开启「规则模式（Rule）」与「系统代理」即可使用。"
+        "heading": "二、四项关键实测指标：如何判断一家机场是否真正靠谱",
+        "body": "购买前不应只看官网宣传的带宽峰值，更应该通过月付试错，在本地宽带晚间 20:00–23:00 高峰时段重点验证以下四项指标：",
+        "bullets": [
+          "晚高峰丢包率与抖动：连续 Ping 或实际拉取 4K 视频流，观察是否频繁出现断流或 TCP 重传。",
+          "真实计费倍率（1.0x）：部分低价套餐看似流量充足，但主力香港/日本节点采用 2x–3x 倍率，实际可用流量直接缩水。",
+          "在线设备数限制：确认是否限制同时在线设备数（3 台 / 5 台 / 不限设备），多设备与软路由用户需提前留意。",
+          "订阅更新与客户端兼容性：优先选择原生支持 Clash/Mihomo、sing-box 与 Shadowrocket 标准的机场，远离强制安装闭源专版客户端的服务。"
+        ],
+        "tip": "实操建议：任何新入手的机场都建议先购买最短周期（月付或按量包），实测两周确认电信/联通/移动三网体验稳定后，再考虑季付或年付优惠。"
       }
     ]
   },
   {
-    "slug": "airport-scam-prevention",
-    "title": "机场防坑与防跑路指南：避开这 5 类高风险特征",
-    "description": "汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。",
-    "category": "避坑指南",
-    "date": "2026-11-28",
-    "readTime": "5 分钟",
-    "tags": ["避坑", "防跑路", "安全"],
+    "slug": "iplc-vs-iepl-vs-bgp-relay",
+    "title": "深度解析：IPLC、IEPL 物理专线与普通 BGP 中转机场到底差在哪？",
+    "description": "从底层路由路径、公网防火墙穿行机制、延迟抖动与抗干扰能力四个维度，讲透 IPLC、IEPL 与公网中转的核心差异。",
+    "category": "网络原理",
+    "date": "2026-12-03",
+    "readTime": "7 分钟",
+    "tags": ["IPLC", "IEPL", "BGP中转", "网络架构"],
     "sections": [
       {
-        "heading": "警惕超低价「永久/不限流量」宣传",
-        "body": "跨境带宽与专线服务器均有刚性成本。宣称 9.9 元包年或不限流量的服务，往往伴随严重超售、限速或短期跑路风险。"
+        "heading": "一、普通公网中转的工作方式与瓶颈",
+        "body": "普通中转机场通常租用国内（如广州、深圳、上海）具备 BGP 多线接入的云服务器作为入口，再通过公网线路将数据加密转发至香港或海外落地服务器。这种方式的优势在于采购成本低、扩容灵活，但数据包在跨境段依然要经过公网国际出口，一旦遇到晚高峰拥堵或跨境路由抖动，延迟和丢包率就会明显上升。"
       },
       {
-        "heading": "切勿安装来源不明的定制客户端",
-        "body": "尽量只从 GitHub 官方仓库或 Apple App Store 下载通用代理客户端，避免下载来源不明的「专版 EXE/APK」安装包。"
+        "heading": "二、IPLC 与 IEPL 物理专线的核心优势",
+        "body": "IPLC（国际私有租用线路）和 IEPL（国际以太网专线）属于运营商级别的跨境内网点对点通道。流量从国内入口进入专线机房后，直接通过底层物理光纤隧道直达境外落地机房，全程不经过公网国际出口拥堵节点。",
+        "bullets": [
+          "超低延迟与极低抖动：深港、沪日物理专线往返延迟通常可稳定在 15ms–35ms，适合外服游戏、SSH 远程开发与实时音视频会议。",
+          "全天候抗拥堵：即便在晚间 21:00 全网流量高峰期，依然能够跑满本地千兆宽带，不易出现突然断流。",
+          "更高的带宽成本：由于专线带宽按 Mbps 昂贵计费，真正的全专线机场月付起步价通常在 ¥18–¥30 以上；若遇到 9.9 元包年还宣称全 IPLC 专线的宣传，需高度警惕虚假标注。"
+        ],
+        "tip": "如何初步辨别真假专线？观察客户端测速与持续下载时的延迟曲线：真正的专线在晚高峰几乎没有毫秒级剧烈波动，且不会因为局部公网波动而大面积同时失联。"
+      }
+    ]
+  },
+  {
+    "slug": "airport-beginner-guide-2027",
+    "title": "2027 科学上网新手 5 分钟入门：从选购套餐到客户端一键导入",
+    "description": "零基础全流程指南：如何根据宽带与设备选择套餐、从官方开源仓库下载客户端、导入机场订阅并开启规则分流。",
+    "category": "新手教程",
+    "date": "2026-12-02",
+    "readTime": "6 分钟",
+    "tags": ["新手入门", "订阅导入", "客户端配置"],
+    "sections": [
+      {
+        "heading": "第一步：选定适合自己的入门套餐",
+        "body": "刚接触代理工具的新手，不需要一上来就购买昂贵的大流量或年付套餐。可以先在「横向对比」页筛选月付 ¥15–¥25、包含 60GB–150GB 流量且支持主流协议的机场进行月付体验。"
       },
       {
-        "heading": "保留备用机场与独立邮箱",
-        "body": "注册机场账号时建议使用独立常用邮箱（不要与其他重要网站共用密码），同时准备一家按量付费的备用机场，防止主力节点临时维护时失联。"
+        "heading": "第二步：获取安全可靠的开源客户端",
+        "body": "不同操作系统对应的主流客户端已非常成熟，请务必通过 GitHub Releases 或官方应用商店下载，切勿轻信网盘来源不明的第三方修改版。",
+        "bullets": [
+          "Windows：推荐 Clash Verge Rev 或 Mihomo Party。",
+          "macOS：推荐 Mihomo Party（原生适配 Apple Silicon M 系列芯片）或 Clash Verge Rev。",
+          "iOS / iPadOS：推荐 Shadowrocket（小火箭），需使用非国区 Apple ID 在 App Store 下载。",
+          "Android：推荐 FlClash 或 NekoBox，支持分应用代理与后台保活。"
+        ]
+      },
+      {
+        "heading": "第三步：导入订阅并开启「规则模式」",
+        "body": "登录机场用户后台，点击「复制订阅链接」或「一键导入 Clash」。在客户端完成配置拉取后，保持默认的「规则（Rule）」模式（切勿长期使用全局模式，否则访问国内网站和网银会变慢），最后打开「系统代理」开关即可正常使用。",
+        "tip": "导入订阅若提示超时或失败，请先检查本地系统时间是否准确（误差超过 1 分钟会导致 TLS 握手失败），或尝试在客户端开启「使用代理更新订阅」。"
+      }
+    ]
+  },
+  {
+    "slug": "hysteria2-vs-vless-reality-trojan",
+    "title": "主流代理协议对比：Trojan、VLESS Reality 与 Hysteria2 该怎么选？",
+    "description": "对比当前机场主流传输协议的加密伪装原理、弱网抗丢包表现、功耗与防火墙穿透能力，帮你匹配最佳协议。",
+    "category": "网络原理",
+    "date": "2026-12-01",
+    "readTime": "7 分钟",
+    "tags": ["Hysteria2", "VLESS", "Reality", "Trojan"],
+    "sections": [
+      {
+        "heading": "一、Shadowsocks 与 Trojan：经典与兼容性的基石",
+        "body": "Shadowsocks（配合 AEAD 加密）在专线隧道内依然以极低的 CPU 开销和极高的吞吐效率占据重要地位；Trojan 则将代理流量完整伪装成标准的 HTTPS/TLS 流量，在绝大多数校园网、企业内网环境下拥有极高的通过率。"
+      },
+      {
+        "heading": "二、VLESS Reality：免证书的高强度 TLS 伪装",
+        "body": "VLESS 结合 XTLS-Vision 与 Reality 协议，能够直接借用真实知名网站的 TLS 握手特征，无需在服务端部署自有域名证书，有效抵御主动探测与特征指纹识别，是当前公网直连与高质量中转节点的主力协议之一。"
+      },
+      {
+        "heading": "三、Hysteria2：基于 QUIC 的弱网加速利器",
+        "body": "与上述基于 TCP 的协议不同，Hysteria2 运行在 UDP/QUIC 之上，并采用针对高丢包链路优化的 Brutal 拥塞控制算法。",
+        "bullets": [
+          "适用场景：移动蜂窝网络（4G/5G）、跨境长距离直连、晚高峰轻微丢包的普通中转节点。",
+          "潜在限制：部分国内运营商或公司防火墙会对高频 UDP 流量进行 QoS 限速，遇到连接不稳定时可切回 Trojan 或 Shadowsocks。"
+        ],
+        "tip": "建议优先使用支持 Mihomo 或 sing-box 内核的现代客户端，它们均已原生内置对 Trojan、VLESS Reality 和 Hysteria2 的完整支持。"
       }
     ]
   },
   {
     "slug": "windows-clash-verge-rev-guide",
-    "title": "Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解",
-    "description": "详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。",
+    "title": "Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则",
+    "description": "详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。",
     "category": "客户端教程",
-    "date": "2026-11-25",
+    "date": "2026-11-30",
     "readTime": "7 分钟",
     "tags": ["Windows", "Clash Verge Rev", "TUN模式"],
     "sections": [
       {
-        "heading": "系统代理与 TUN 模式的区别",
-        "body": "系统代理仅接管遵循系统 Proxy 设置的浏览器和应用；而 TUN 模式通过虚拟网卡接管全局流量，适合终端命令行（Git/Docker/pip/npm）、游戏及不走系统代理的桌面软件。"
+        "heading": "一、系统代理 vs TUN 虚拟网卡模式",
+        "body": "很多用户开启系统代理后发现浏览器能正常访问，但终端里的 Git、Docker、pip、npm 或部分桌面软件依然报错超时。这是因为系统代理仅对读取 Windows Proxy 设置的应用生效，而 TUN 模式会在系统底层创建一张虚拟网卡，接管全部三层网络数据包。",
+        "bullets": [
+          "日常网页浏览：开启「系统代理」即可，资源占用最低，与内网软件兼容性最好。",
+          "开发者终端与游戏场景：安装「服务模式（Service Mode）」并开启「TUN 模式」，即可让命令行工具与全系统应用自动遵循分流规则。"
+        ]
       },
       {
-        "heading": "开启 TUN 模式的正确步骤",
-        "body": "在 Clash Verge Rev 设置中先安装服务模式（Service Mode），随后打开「虚拟网卡模式（TUN）」开关即可。若遇到内网公司网站访问异常，可在覆写规则中将内网段加入直连。"
-      }
-    ]
-  },
-  {
-    "slug": "ios-shadowrocket-apple-id-guide",
-    "title": "iOS 小火箭 Shadowrocket 下载与美区 Apple ID 安全注意事项",
-    "description": "介绍非国区 Apple ID 的正确登录方式（切勿登录 iCloud），以及 Shadowrocket 订阅更新与分流配置要点。",
-    "category": "客户端教程",
-    "date": "2026-11-22",
-    "readTime": "5 分钟",
-    "tags": ["iOS", "Shadowrocket", "Apple ID"],
-    "sections": [
-      {
-        "heading": "仅在 App Store 登录，切勿登录系统 iCloud",
-        "body": "使用外区账号下载应用时，务必只打开 App Store 右上角头像进行切换登录；绝对不要在手机「设置」顶部的 Apple ID / iCloud 处登录他人共享账号，以免造成设备锁死或隐私同步泄漏。"
-      },
-      {
-        "heading": "开启订阅自动更新",
-        "body": "在 Shadowrocket 设置中开启「打开时更新订阅」与「后台更新」，确保机场节点域名或端口变更后能第一时间同步。"
+        "heading": "二、开启 TUN 模式的标准步骤与排错",
+        "body": "在 Clash Verge Rev 左侧进入「设置」，先点击「服务模式」旁的安装按钮并授予管理员权限；安装完成后返回设置打开「TUN 模式」开关。若开启后发现公司内网或局域网 NAS 无法访问，请在「覆写规则」中将 `10.0.0.0/8`、`172.16.0.0/12`、`192.168.0.0/16` 与内网域名加入 `DIRECT` 直连。"
       }
     ]
   },
   {
     "slug": "macos-mihomo-tun-guide",
-    "title": "macOS 客户端配置：Mihomo Party TUN 模式与终端代理设置",
-    "description": "介绍 macOS 下 Mihomo Party 的安装、Apple Silicon 原生适配、TUN 虚拟网卡接管与命令行终端代理配置方法。",
+    "title": "macOS 代理配置指南：Mihomo Party 原生适配与终端无缝加速",
+    "description": "针对 macOS（含 M1/M2/M3/M4 芯片）介绍 Mihomo Party 的安装权限处理、TUN 模式配置以及 iTerm2/Terminal 代理联动。",
     "category": "客户端教程",
-    "date": "2026-11-20",
-    "readTime": "5 分钟",
-    "tags": ["macOS", "Mihomo Party", "TUN模式"],
+    "date": "2026-11-28",
+    "readTime": "6 分钟",
+    "tags": ["macOS", "Mihomo Party", "终端代理"],
     "sections": [
       {
-        "heading": "为什么推荐 Mihomo Party",
-        "body": "Mihomo Party 原生支持 Apple Silicon (M1/M2/M3/M4) 芯片，界面简洁且内置完整的覆写规则与终端环境变量一键复制功能。"
+        "heading": "一、为什么 macOS 首选 Mihomo Party",
+        "body": "Mihomo Party 基于现代跨平台框架与最新 Mihomo 内核构建，提供 Apple Silicon 原生 ARM64 安装包，内置轻量覆写、分流可视化与一键复制终端代理环境变量（`export https_proxy=...`），同时支持系统级 TUN 接管。"
       },
       {
-        "heading": "开启 TUN 模式接管终端流量",
-        "body": "在设置中授权并开启 TUN 模式后，Git、Homebrew、Docker、npm 与 pip 等命令行工具无需额外设置 HTTP_PROXY 即可稳定走分流规则。"
+        "heading": "二、安装提示「已损坏」与 TUN 授权处理",
+        "body": "首次运行部分 GitHub 开源应用时若触发 macOS Gatekeeper 提示，可在终端执行 `xattr -cr /Applications/Mihomo\\ Party.app` 后正常打开。开启 TUN 模式时输入开机密码授权内核权限，即可让 Homebrew、Docker Desktop、Git 与 Xcode 无缝走规则分流。"
+      }
+    ]
+  },
+  {
+    "slug": "ios-shadowrocket-apple-id-guide",
+    "title": "iOS 小火箭 Shadowrocket 下载安全规范与订阅自动更新设置",
+    "description": "重点提醒非国区 Apple ID 的正确登录边界（切勿登录 iCloud），以及 Shadowrocket 的分流配置与后台自动更新技巧。",
+    "category": "客户端教程",
+    "date": "2026-11-26",
+    "readTime": "5 分钟",
+    "tags": ["iOS", "Shadowrocket", "Apple ID安全"],
+    "sections": [
+      {
+        "heading": "一、外区 Apple ID 登录红线：仅登录 App Store",
+        "body": "由于国区 App Store 未上架代理类工具，需要切换到美区或港区 Apple ID 下载 Shadowrocket。最安全的做法是自行注册或使用独立个人外区账号；若临时借用他人账号，切记只能在「App Store 右上角头像」处退出并登录，绝对禁止在手机「设置」顶部的 Apple ID / iCloud 处登录他人账号，以防设备被远程锁定或照片通讯录同步泄漏。"
+      },
+      {
+        "heading": "二、Shadowrocket 常用实用设置",
+        "body": "导入订阅后，建议进入 Shadowrocket「设置 → 订阅」，开启「打开时更新」与「自动后台更新」，并将「全局路由」保持在「配置（Config）」，确保机场更新节点端口或域名后能自动同步，同时国内 App 保持直连高速访问。"
       }
     ]
   },
   {
     "slug": "android-client-split-tunneling",
-    "title": "Android 安卓端代理配置：FlClash 与分应用代理教程",
-    "description": "讲解安卓端开源客户端 FlClash 的订阅导入、分应用代理（黑白名单）与后台保活设置。",
+    "title": "Android 安卓代理优化：FlClash 分应用代理与后台防杀教程",
+    "description": "讲解安卓开源客户端 FlClash 与 NekoBox 的分应用黑白名单配置，解决银行、支付软件异常及锁屏断连问题。",
     "category": "客户端教程",
-    "date": "2026-11-18",
-    "readTime": "4 分钟",
+    "date": "2026-11-24",
+    "readTime": "5 分钟",
     "tags": ["Android", "FlClash", "分应用代理"],
     "sections": [
       {
-        "heading": "配置分应用代理避免国内应用异常",
-        "body": "在安卓客户端中开启「访问控制 / 分应用代理」，可将网银、政务及常用国内支付软件加入绕过名单（黑名单），兼顾流畅度与兼容性。"
+        "heading": "一、善用分应用代理（绕过国内高频应用）",
+        "body": "部分国内银行、政务和外卖软件在检测到全局 VPN 接口后会弹出安全提示或定位异常。在 FlClash 或 Clash Meta for Android 中开启「访问控制（绕过模式/黑名单）」，勾选国内银行、微信、支付宝及本地生活 App，即可让它们完全绕过虚拟网卡直连，兼顾流畅与安全。"
       },
       {
-        "heading": "电池优化与后台保活",
-        "body": "在系统「应用信息 → 电池」中将代理客户端设为「不受限制」，防止锁屏后后台 VPN 服务被系统休眠断开。"
+        "heading": "二、解决锁屏后断连：电池优化与后台锁定",
+        "body": "国产安卓系统（MIUI/HyperOS、ColorOS、HarmonyOS）默认会对后台网络进程进行省电休眠。请在系统「设置 → 应用管理 → 电池」中将客户端设为「无限制/不优化」，并在多任务界面下拉锁定该应用。"
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt-claude-residential-ip-guide",
+    "title": "ChatGPT、Claude 与 Gemini 稳定访问指南：如何识别纯净 IP 与防降智",
+    "description": "剖析 AI 平台风控机制，解释双 ISP 住宅 IP 与普通机房 IP 的差异，并给出固定策略组防跳变配置方案。",
+    "category": "AI 与流媒体",
+    "date": "2026-11-22",
+    "readTime": "6 分钟",
+    "tags": ["ChatGPT", "Claude", "纯净IP", "防风控"],
+    "sections": [
+      {
+        "heading": "一、为什么 AI 工具比流媒体更容易触发风控？",
+        "body": "OpenAI、Anthropic 与 Google 对高频并发的数据中心 IP 段极为敏感。当大量用户共用同一个机房出口 IP 请求接口时，极易触发 Cloudflare 人机验证、ChatGPT 回复质量下降（降智）或直接提示「Access Denied」。"
+      },
+      {
+        "heading": "二、提升 AI 访问稳定性的三个实战技巧",
+        "body": "结合实测经验，通过以下三项配置可大幅降低风控概率：",
+        "bullets": [
+          "优先选择标注「原生 IP / 双 ISP / 家宽落地」的美国、日本或新加坡节点，避开香港节点。",
+          "在客户端为 AI 域名单独建立策略组并手动固定单一节点，切忌使用 `url-test` 自动测速切换（IP 频繁跨区跳变最容易封号）。",
+          "配合客户端开启严格 DNS 分流，确保域名解析地区与出口节点地区保持一致。"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "airport-scam-prevention",
+    "title": "机场防坑与防跑路实战手册：识别高风险信号与双机场容灾方案",
+    "description": "总结机场跑路前的常见异常征兆、低价不限流量陷阱与账号隐私隔离策略，保护你的资金与数据安全。",
+    "category": "避坑指南",
+    "date": "2026-11-20",
+    "readTime": "6 分钟",
+    "tags": ["避坑指南", "防跑路", "安全策略"],
+    "sections": [
+      {
+        "heading": "一、警惕这四类高风险营销特征",
+        "body": "跨境专线与合规服务器具有刚性带宽成本，任何违背商业常识的促销都需要保持冷静：",
+        "bullets": [
+          "超低价「永久会员」或「¥9.9 不限流量包年」：往往伴随极度超售、限速甚至短期圈钱跑路。",
+          "频繁更换域名且工单长期无回复：说明运维团队可能已缩减投入或面临上游清退。",
+          "突然推出高额充值返现或强制要求长期续费：常为资金链紧张的预警信号。",
+          "要求下载来源不明的「专用破解版客户端」：存在植入木马或劫持本地流量的安全隐患。"
+        ]
+      },
+      {
+        "heading": "二、日常安全隔离与容灾建议",
+        "body": "注册机场账号时请使用独立邮箱与随机密码，切勿与常用网银、工作邮箱共用密码；同时采用「1 家主力专线 + 1 家按量备用」的组合，即使主线遇到临时维护也能秒级切换。"
       }
     ]
   }

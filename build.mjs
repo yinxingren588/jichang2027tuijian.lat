@@ -302,12 +302,13 @@ writePage(
         <div class="section-head">
           <div>
             <h2>最新教程与避坑指南</h2>
-            <p class="section-sub">从客户端下载、TUN 模式配置到防跑路识别要点。</p>
+            <p class="section-sub">涵盖 2027 选型指南、专线原理、全平台客户端配置与防跑路手册（共 ${articles.length} 篇）。</p>
           </div>
-          <a href="/blog/" class="more-link">全部文章 →</a>
+          <a href="/blog/" class="more-link">全部 ${articles.length} 篇文章 →</a>
         </div>
         <div class="grid-2">
           ${articles
+            .slice(0, 4)
             .map(
               (post) => `
             <article class="card">
@@ -542,34 +543,47 @@ writePage(
 );
 
 // 7. Blog List & Article Pages
+const blogCategories = ['全部文章', ...new Set(articles.map((p) => p.category))];
+
 writePage(
   '/blog/',
   renderLayout({
     title: `博客文章与技术教程｜${site.siteName}`,
-    description: '科学上网入门指南、Clash Verge Rev 配置、iOS 小火箭教程、防坑避险与网络工具分享。',
+    description: '科学上网入门指南、IEPL/IPLC 专线原理、Clash Verge Rev 配置、iOS 小火箭教程、AI 纯净 IP 与防坑避险实战手册。',
     canonicalPath: '/blog/',
     activeNav: '/blog/',
     body: `
     <div class="container">
       <div class="page-head">
         <div class="breadcrumb"><a href="/">首页</a> / 博客文章</div>
-        <h1>博客文章与配置指南</h1>
-        <p class="section-sub">支持按关键词实时检索教程与避坑文章。</p>
+        <h1>博客文章与技术指南（共 ${articles.length} 篇）</h1>
+        <p class="section-sub">支持按分类筛选与关键词实时检索教程、网络原理和避坑指南。</p>
       </div>
-      <div style="margin-bottom:22px;">
-        <input id="blogSearch" type="search" class="tool-input" style="max-width:420px;" placeholder="搜索教程关键词，例如：Clash、iOS、避坑...">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px;">
+        <div class="filter-bar" style="margin-bottom:0;" data-filter-group="[data-blog-card]">
+          ${blogCategories
+            .map(
+              (cat, i) =>
+                `<button type="button" class="pill ${i === 0 ? 'active' : ''}" data-filter="${i === 0 ? 'all' : esc(cat)}">${esc(cat)}</button>`
+            )
+            .join('')}
+        </div>
+        <input id="blogSearch" type="search" class="tool-input" style="max-width:340px;" placeholder="搜索关键词，例如：IPLC、Clash、ChatGPT...">
       </div>
       <div class="grid-2">
         ${articles
           .map(
             (post) => `
-          <article class="card" data-blog-card>
+          <article class="card" data-blog-card data-cats="${esc(post.category)}">
             <div class="card-top">
               <span class="badge">${esc(post.category)}</span>
               <span class="section-sub">${post.date} · ${esc(post.readTime)}</span>
             </div>
             <h3><a href="/blog/${post.slug}/">${esc(post.title)}</a></h3>
             <p>${esc(post.description)}</p>
+            <div class="tag-row">
+              ${(post.tags || []).map((t) => `<span class="badge">#${esc(t)}</span>`).join('')}
+            </div>
             <div class="card-actions">
               <a href="/blog/${post.slug}/" class="more-link">阅读全文 →</a>
             </div>
@@ -581,26 +595,80 @@ writePage(
   })
 );
 
+const formatInlineCode = (text) =>
+  esc(text).replace(/`([^`]+)`/g, '<code>$1</code>');
+
 for (const post of articles) {
   const related = articles.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const tocHtml =
+    post.sections.length > 1
+      ? `<nav class="toc-box" aria-label="文章目录">
+          <div class="toc-title">本文目录</div>
+          <ol class="toc-list">
+            ${post.sections
+              .map((s, idx) => `<li><a href="#sec-${idx}">${esc(s.heading)}</a></li>`)
+              .join('')}
+          </ol>
+        </nav>`
+      : '';
+
+  const articleLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: post.title,
+      description: post.description,
+      datePublished: post.date,
+      dateModified: post.date,
+      author: { '@type': 'Organization', name: site.author },
+      publisher: { '@type': 'Organization', name: site.siteName, url: site.siteUrl },
+      mainEntityOfPage: `${site.siteUrl}/blog/${post.slug}/`,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '首页', item: `${site.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: '博客文章', item: `${site.siteUrl}/blog/` },
+        { '@type': 'ListItem', position: 3, name: post.title, item: `${site.siteUrl}/blog/${post.slug}/` },
+      ],
+    },
+  ];
+
   writePage(
     `/blog/${post.slug}/`,
     renderLayout({
       title: `${post.title}｜${site.siteName}`,
       description: post.description,
+      keywords: (post.tags || []).join(','),
       canonicalPath: `/blog/${post.slug}/`,
       activeNav: '/blog/',
+      jsonLd: articleLd,
       body: `
       <div class="container">
         <div class="page-head">
           <div class="breadcrumb"><a href="/">首页</a> / <a href="/blog/">博客文章</a> / ${esc(post.category)}</div>
-          <span class="badge" style="margin-bottom:10px;">${esc(post.category)} · ${post.date} · ${esc(post.readTime)}</span>
+          <span class="badge" style="margin-bottom:10px;">${esc(post.category)} · ${post.date} · 预计阅读 ${esc(post.readTime)}</span>
           <h1>${esc(post.title)}</h1>
           <p class="section-sub">${esc(post.description)}</p>
+          <div class="tag-row">
+            ${(post.tags || []).map((t) => `<span class="badge">#${esc(t)}</span>`).join('')}
+          </div>
         </div>
         <article class="prose">
+          ${tocHtml}
           ${post.sections
-            .map((s) => `<h2>${esc(s.heading)}</h2><p>${esc(s.body)}</p>`)
+            .map(
+              (s, idx) => `
+            <h2 id="sec-${idx}">${esc(s.heading)}</h2>
+            <p>${formatInlineCode(s.body)}</p>
+            ${
+              s.bullets && s.bullets.length
+                ? `<ul>${s.bullets.map((b) => `<li>${formatInlineCode(b)}</li>`).join('')}</ul>`
+                : ''
+            }
+            ${s.tip ? `<div class="notice">${formatInlineCode(s.tip)}</div>` : ''}`
+            )
             .join('')}
         </article>
         <section class="section">

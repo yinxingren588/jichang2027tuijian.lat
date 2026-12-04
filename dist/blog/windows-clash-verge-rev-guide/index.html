@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解｜2027机场推荐</title>
-  <meta name="description" content="详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。">
-  <meta name="keywords" content="机场推荐,2027机场推荐,VPN推荐,梯子推荐,机场对比,专线机场,科学上网指南,jichang2027tuijian.lat">
+  <title>Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则｜2027机场推荐</title>
+  <meta name="description" content="详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。">
+  <meta name="keywords" content="Windows,Clash Verge Rev,TUN模式">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichang2027tuijian.lat/blog/windows-clash-verge-rev-guide/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/logo.svg">
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="2027机场推荐">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解｜2027机场推荐">
-  <meta property="og:description" content="详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。">
+  <meta property="og:title" content="Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则｜2027机场推荐">
+  <meta property="og:description" content="详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。">
   <meta property="og:url" content="https://jichang2027tuijian.lat/blog/windows-clash-verge-rev-guide/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解｜2027机场推荐">
-  <meta name="twitter:description" content="详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。">
+  <meta name="twitter:title" content="Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则｜2027机场推荐">
+  <meta name="twitter:description" content="详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。">
   <link rel="stylesheet" href="/assets/css/style.css">
-  
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则","description":"详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Organization","name":"2027机场观察编辑部"},"publisher":{"@type":"Organization","name":"2027机场推荐","url":"https://jichang2027tuijian.lat"},"mainEntityOfPage":"https://jichang2027tuijian.lat/blog/windows-clash-verge-rev-guide/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichang2027tuijian.lat/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://jichang2027tuijian.lat/blog/"},{"@type":"ListItem","position":3,"name":"Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则","item":"https://jichang2027tuijian.lat/blog/windows-clash-verge-rev-guide/"}]}]</script>
 </head>
 <body>
   <header class="site-header">
@@ -41,26 +41,43 @@
       <div class="container">
         <div class="page-head">
           <div class="breadcrumb"><a href="/">首页</a> / <a href="/blog/">博客文章</a> / 客户端教程</div>
-          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-25 · 7 分钟</span>
-          <h1>Windows 客户端配置：Clash Verge Rev 系统代理与 TUN 模式详解</h1>
-          <p class="section-sub">详细说明 Clash Verge Rev 在 Windows 下的安装、订阅导入、TUN 虚拟网卡模式开启与常见端口冲突排查。</p>
+          <span class="badge" style="margin-bottom:10px;">客户端教程 · 2026-11-30 · 预计阅读 7 分钟</span>
+          <h1>Windows 客户端进阶：Clash Verge Rev 系统代理、TUN 模式与覆写规则</h1>
+          <p class="section-sub">详尽讲解 Clash Verge Rev 在 Windows 下的服务模式安装、TUN 虚拟网卡接管命令行流量，以及常见端口冲突排查。</p>
+          <div class="tag-row">
+            <span class="badge">#Windows</span><span class="badge">#Clash Verge Rev</span><span class="badge">#TUN模式</span>
+          </div>
         </div>
         <article class="prose">
-          <h2>系统代理与 TUN 模式的区别</h2><p>系统代理仅接管遵循系统 Proxy 设置的浏览器和应用；而 TUN 模式通过虚拟网卡接管全局流量，适合终端命令行（Git/Docker/pip/npm）、游戏及不走系统代理的桌面软件。</p><h2>开启 TUN 模式的正确步骤</h2><p>在 Clash Verge Rev 设置中先安装服务模式（Service Mode），随后打开「虚拟网卡模式（TUN）」开关即可。若遇到内网公司网站访问异常，可在覆写规则中将内网段加入直连。</p>
+          <nav class="toc-box" aria-label="文章目录">
+          <div class="toc-title">本文目录</div>
+          <ol class="toc-list">
+            <li><a href="#sec-0">一、系统代理 vs TUN 虚拟网卡模式</a></li><li><a href="#sec-1">二、开启 TUN 模式的标准步骤与排错</a></li>
+          </ol>
+        </nav>
+          
+            <h2 id="sec-0">一、系统代理 vs TUN 虚拟网卡模式</h2>
+            <p>很多用户开启系统代理后发现浏览器能正常访问，但终端里的 Git、Docker、pip、npm 或部分桌面软件依然报错超时。这是因为系统代理仅对读取 Windows Proxy 设置的应用生效，而 TUN 模式会在系统底层创建一张虚拟网卡，接管全部三层网络数据包。</p>
+            <ul><li>日常网页浏览：开启「系统代理」即可，资源占用最低，与内网软件兼容性最好。</li><li>开发者终端与游戏场景：安装「服务模式（Service Mode）」并开启「TUN 模式」，即可让命令行工具与全系统应用自动遵循分流规则。</li></ul>
+            
+            <h2 id="sec-1">二、开启 TUN 模式的标准步骤与排错</h2>
+            <p>在 Clash Verge Rev 左侧进入「设置」，先点击「服务模式」旁的安装按钮并授予管理员权限；安装完成后返回设置打开「TUN 模式」开关。若开启后发现公司内网或局域网 NAS 无法访问，请在「覆写规则」中将 <code>10.0.0.0/8</code>、<code>172.16.0.0/12</code>、<code>192.168.0.0/16</code> 与内网域名加入 <code>DIRECT</code> 直连。</p>
+            
+            
         </article>
         <section class="section">
           <div class="section-head"><h2>继续阅读</h2><a href="/blog/" class="more-link">全部文章 →</a></div>
           <div class="grid-2">
             
               <article class="card">
-                <span class="badge">新手教程</span>
-                <h3><a href="/blog/airport-beginner-guide-2027/">2027 科学上网新手 5 分钟入门：从挑选机场到导入订阅</a></h3>
-                <p>零基础手把手教你挑选合适套餐、下载官方开源客户端、导入机场订阅并开启分流规则，5 分钟完成稳定配置。</p>
+                <span class="badge">选型指南</span>
+                <h3><a href="/blog/airport-selection-guide-2027/">2027 机场推荐与科学上网选型完整指南：从线路架构到避坑实操</a></h3>
+                <p>系统拆解 2027 年主流机场的 IEPL/IPLC 专线架构、三网入口匹配、计费倍率陷阱与多维度实测方法，助你一次性选对稳定主力服务。</p>
               </article>
               <article class="card">
-                <span class="badge">避坑指南</span>
-                <h3><a href="/blog/airport-scam-prevention/">机场防坑与防跑路指南：避开这 5 类高风险特征</a></h3>
-                <p>汇总选购机场时常见的跑路前兆、虚假不限流量陷阱与钓鱼客户端风险，帮助你保护资金与账号安全。</p>
+                <span class="badge">网络原理</span>
+                <h3><a href="/blog/iplc-vs-iepl-vs-bgp-relay/">深度解析：IPLC、IEPL 物理专线与普通 BGP 中转机场到底差在哪？</a></h3>
+                <p>从底层路由路径、公网防火墙穿行机制、延迟抖动与抗干扰能力四个维度，讲透 IPLC、IEPL 与公网中转的核心差异。</p>
               </article>
           </div>
         </section>
@@ -96,7 +113,7 @@
       </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-11-30</span>
+        <span>© 2027 2027机场推荐 (jichang2027tuijian.lat) · 最近更新：2026-12-04</span>
         <span><a href="/sitemap/">网站地图</a> · <a href="/sitemap.xml">Sitemap XML</a> · <a href="/disclaimer/">免责声明</a></span>
       </div>
     </div>
